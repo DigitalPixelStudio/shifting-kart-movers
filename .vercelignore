@@ -1,0 +1,6 @@
+server.js
+server.log
+leads.jsonl
+.git
+.env
+.env.*
