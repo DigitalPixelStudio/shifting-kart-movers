@@ -1,5 +1,5 @@
-const CACHE = 'shifting-kart-v11';
-const ASSETS = ['/', '/services', '/areas', '/contact', '/styles.css?v=11', '/client.js?v=11', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
+const CACHE = 'shifting-kart-v12';
+const ASSETS = ['/', '/services', '/areas', '/contact', '/styles.css?v=12', '/client.js?v=12', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png?v=12', '/icon-maskable-512.png?v=12'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
