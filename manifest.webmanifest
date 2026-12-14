@@ -1,0 +1,25 @@
+{
+  "name": "Shifting Kart Packer & Movers",
+  "short_name": "Shifting Kart",
+  "description": "Fixed-Price Home & Office Shifting in Bengaluru by Md Nawaz — Instant Dual-Lift Calculator & AI Voice Assistant.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050505",
+  "theme_color": "#ff5a1f",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

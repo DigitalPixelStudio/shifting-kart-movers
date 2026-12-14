@@ -1,0 +1,86 @@
+{
+  "brand": "Shifting Kart Packer & Movers",
+  "location": "Shivajinagar, Bengaluru 560051, Karnataka, India",
+  "owner": "Md Nawaz",
+  "phone": "+91 76765 68207",
+  "platforms": ["Google Search Ads", "Microsoft Bing Search Ads", "Google Search Console"],
+  "positive_keywords": {
+    "high_intent_exact": [
+      "packers and movers in shivajinagar bangalore",
+      "packers and movers bangalore fixed price",
+      "home shifting services in bangalore",
+      "1 bhk shifting charges in bangalore",
+      "2 bhk house shifting bangalore",
+      "3 bhk packers and movers bangalore",
+      "best packers and movers near me bangalore",
+      "local house shifting bangalore",
+      "shifting kart packer and movers",
+      "same day packers and movers bangalore"
+    ],
+    "locality_phrase": [
+      "packers and movers indiranagar",
+      "packers and movers whitefield bangalore",
+      "packers and movers koramangala",
+      "packers and movers hsr layout",
+      "packers and movers electronic city",
+      "packers and movers hebbal",
+      "packers and movers marathahalli",
+      "packers and movers jayanagar",
+      "packers and movers jp nagar",
+      "packers and movers frazer town",
+      "packers and movers malleshwaram",
+      "packers and movers rajajinagar",
+      "packers and movers yelahanka",
+      "packers and movers bellandur"
+    ],
+    "service_intent": [
+      "office relocation services bangalore",
+      "5 layer packing house shifting",
+      "bike transport from bangalore",
+      "car carrier service bangalore",
+      "bangalore to hyderabad packers and movers",
+      "bangalore to chennai home shifting",
+      "bangalore to mysuru house shifting",
+      "bangalore to pune packers and movers",
+      "household storage warehouse bangalore",
+      "verified movers with lift calculator bangalore"
+    ]
+  },
+  "negative_keywords": {
+    "job_and_business_seekers": [
+      "jobs", "hiring", "salary", "vacancy", "driver job", "helper job",
+      "franchise", "business plan", "how to start", "registration", "gst format",
+      "software", "crm", "leads provider", "website template"
+    ],
+    "non_buyers_and_diy": [
+      "free", "diy", "used boxes", "old cartons", "scrap", "cardboard price",
+      "bubble wrap roll wholesale", "packing tape wholesale", "rent tempo only",
+      "self drive truck", "second hand furniture"
+    ],
+    "wrong_service_type": [
+      "courier", "speed post", "dtdc", "delhivery tracking", "blue dart tracking",
+      "train parcel", "indian railway luggage", "airport baggage", "international shipping",
+      "export cargo", "air freight", "usa", "uk", "dubai", "canada"
+    ],
+    "low_intent_research": [
+      "pdf", "ppt", "essay", "meaning", "definition", "images", "logo download",
+      "poster", "visiting card design", "quora", "wikipedia", "review scam"
+    ]
+  },
+  "ad_extensions": {
+    "sitelinks": [
+      { "text": "Instant Dual-Lift Calculator", "url": "/#calculator" },
+      { "text": "Fixed 1 RK–5 BHK Rate Cards", "url": "/#pricing" },
+      { "text": "All Bengaluru Pincode Areas", "url": "/areas" },
+      { "text": "Home, Office & Storage Services", "url": "/services" },
+      { "text": "Shivajinagar HQ & Callback", "url": "/contact" }
+    ],
+    "callouts": [
+      "1 RK From ₹6,000 Fixed",
+      "Zero Hidden Floor Fees",
+      "5-Layer Safe Packing",
+      "Same-Day Bengaluru Dispatch",
+      "Direct Owner: Md Nawaz"
+    ]
+  }
+}

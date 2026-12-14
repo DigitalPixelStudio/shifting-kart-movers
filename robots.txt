@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /leads.jsonl
+Disallow: /server.log
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://shiftingkartmovers.in/sitemap.xml
