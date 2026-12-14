@@ -97,10 +97,19 @@ function register3DStage(stageId, rigId, initX, initY, zoomScale) {
   if (!stage || !rig) return;
   let rx = initX, ry = initY, dragging = false, lx = 0, ly = 0;
 
+  const getScale = () => {
+    const w = window.innerWidth;
+    if (w <= 420) return +(zoomScale * 0.78).toFixed(2);
+    if (w <= 640) return +(zoomScale * 0.88).toFixed(2);
+    if (w <= 1024) return +(zoomScale * 0.94).toFixed(2);
+    return zoomScale;
+  };
   const render = () => {
-    rig.style.transform = `scale3d(${zoomScale}, ${zoomScale}, ${zoomScale}) rotateX(${rx}deg) rotateY(${ry}deg)`;
+    const sc = getScale();
+    rig.style.transform = `scale3d(${sc}, ${sc}, ${sc}) rotateX(${rx}deg) rotateY(${ry}deg)`;
   };
   render();
+  window.addEventListener('resize', render, { passive: true });
 
   stage.addEventListener('pointerdown', (e) => {
     dragging = true; lx = e.clientX; ly = e.clientY;
